@@ -1,0 +1,16 @@
+C:\Users\student\Desktop\newconsole\bin\Debug\net11.0\newconsole.exe
+C:\Users\student\Desktop\newconsole\bin\Debug\net11.0\newconsole.deps.json
+C:\Users\student\Desktop\newconsole\bin\Debug\net11.0\newconsole.runtimeconfig.json
+C:\Users\student\Desktop\newconsole\bin\Debug\net11.0\newconsole.runtimeconfig.dev.json
+C:\Users\student\Desktop\newconsole\bin\Debug\net11.0\newconsole.dll
+C:\Users\student\Desktop\newconsole\bin\Debug\net11.0\newconsole.pdb
+C:\Users\student\Desktop\newconsole\obj\Debug\net11.0\newconsole.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\student\Desktop\newconsole\obj\Debug\net11.0\newconsole.AssemblyInfoInputs.cache
+C:\Users\student\Desktop\newconsole\obj\Debug\net11.0\newconsole.AssemblyInfo.cs
+C:\Users\student\Desktop\newconsole\obj\Debug\net11.0\newconsole.csproj.CoreCompileInputs.cache
+C:\Users\student\Desktop\newconsole\obj\Debug\net11.0\newconsole.dll
+C:\Users\student\Desktop\newconsole\obj\Debug\net11.0\refint\newconsole.dll
+C:\Users\student\Desktop\newconsole\obj\Debug\net11.0\newconsole.pdb
+C:\Users\student\Desktop\newconsole\obj\Debug\net11.0\newconsole.genruntimeconfig.cache
+C:\Users\student\Desktop\newconsole\obj\Debug\net11.0\ref\newconsole.dll
+C:\Users\student\Desktop\newconsole\obj\Debug\net11.0\newconsole.csproj.Up2Date
