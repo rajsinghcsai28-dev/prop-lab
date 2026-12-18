@@ -14,3 +14,4 @@ C:\Users\student\Desktop\newconsole\obj\Debug\net11.0\newconsole.pdb
 C:\Users\student\Desktop\newconsole\obj\Debug\net11.0\newconsole.genruntimeconfig.cache
 C:\Users\student\Desktop\newconsole\obj\Debug\net11.0\ref\newconsole.dll
 C:\Users\student\Desktop\newconsole\obj\Debug\net11.0\newconsole.csproj.Up2Date
+C:\Users\student\Desktop\newconsole\obj\Debug\net11.0\newconsole.sourcelink.json
