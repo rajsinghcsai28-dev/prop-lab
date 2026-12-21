@@ -1,63 +1,41 @@
-﻿// // // // int attandence =78;
-// // // // // if(attandence>=75)
-// // // // // {
-// // // // //     Console.WriteLine("eligible for exam");
-// // // // // }
-// // // // // else
-// // // // // {
-// // // // //     Console.WriteLine("Attandence shortage");
-// // // // // }
+﻿
+IFlyable p1 =new Warrior();
+IFlyable p2 = new Mage();
+  p1.Attack();
+        p2.Attack();
 
-// // // // // string status = (attandence>=75)? "pass": "detained";
-// // // // // Console.WriteLine("you are" + status);
-
-// // // // var name = "<raj singh>";
-// // // // Console.WriteLine($"Hello{name}" );
-// // // for(int i =1; i<=3; i++)
-// // // {
-// // //     Console.WriteLine($"attempt{i}");
-// // // }
-
-// // var battery = 10;
-// // while (battery > 0)
-// // {
-// //     Console.WriteLine($"Your battery percentage is {battery}");
-// //     battery--;
-// // }
-
-// string[] squads = {"Stark spark"};
-// foreach(var squad in squads)
-// {
-//     Console.WriteLine(squad);
-// }
-
-var attempt = 3;
-
-start:
-Console.WriteLine("Enter your name: ");
-string? name = Console.ReadLine();
-
-if (string.IsNullOrEmpty(name))
+interface IFlyable
 {
-    attempt--;
+    void Attack();
+}
 
-    if (attempt == 0)
+class Character : IFlyable
+{
+
+    public string name;
+    public int health;
+    public int level;
+
+    public virtual void Attack()
     {
-        goto attemptCompleted;
-    }
-    else
-    {
-        Console.WriteLine($"YOU HAVE {attempt} attempts remaining");
-        goto start;
+        Console.WriteLine("Character attack");
     }
 }
 
-Console.Write("Enter your birth year: ");
-int.TryParse(Console.ReadLine(), out int birthyear);
+class Warrior : Character
+{
+    public override void Attack()
+    {
+        Console.WriteLine("Warrior attack with sword");
+    }
 
-Console.WriteLine($"Hi {name}, you are roughly {2026 - birthyear} years old.");
+}
 
-return;
+class Mage : Character
+{
+    public override void Attack()
+    {
+        Console.WriteLine("Mage attack with magic");
+    }
+}
 
-attemptCompleted:
-Console.WriteLine("Your attempts are completed!");
