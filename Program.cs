@@ -40,6 +40,7 @@ class Mage : Character
 }
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 using System.IO.Pipelines;
 
 int[] prices = {450,120,890,300 };
@@ -71,5 +72,7 @@ var StudentScore = new Dictionary<string, int>
 {
     Console.WriteLine($"{entry.Key} : {entry.Value}");
 }
+=======
+>>>>>>> 3da38073e2e937e928ebbedbc0e4008128e66956
 =======
 >>>>>>> 3da38073e2e937e928ebbedbc0e4008128e66956
