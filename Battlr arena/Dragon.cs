@@ -1,18 +1,22 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Text;
+﻿
+using System;
 
 namespace Battlr_arena
 {
-    class Dragon : Character, IFlyable;
+    public class Dragon : Character, IFlyable
     {
-        public Dragon(string name) : base(Name) { }
+        public Dragon(string name) : base(name)
+        {
+        }
 
-        public override void Attack() =>
-        Console.WriteLine($"{Name} breathes fire ! ");
+        public override void Attack()
+        {
+            Console.WriteLine($"{Name} breathes fire!");
+        }
 
-            public void Fly() { }
-        Console.WriteLine($"{name} takes flight ! ");
-       
+        public void Fly()
+        {
+            Console.WriteLine($"{Name} takes flight!");
+        }
     }
 }
